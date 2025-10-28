@@ -1,0 +1,159 @@
+/* === CONTENEDOR PRINCIPAL SECCIÓN === */
+.imagen-crud,
+.cambio-password {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* === TITULOS === */
+.imagen-crud h3,
+.cambio-password h3 {
+  color: #146c43; /* Verde institucional */
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* === FORMULARIOS === */
+.form-imagen,
+.form-cambio-password {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-file,
+.select-tipo,
+.input-password {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: #f8f8f8;
+  flex: 1 1 200px;
+}
+
+.btn-subir,
+.btn-actualizar {
+  background-color: #198754;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-subir:hover,
+.btn-actualizar:hover {
+  background-color: #146c43;
+  transform: scale(1.05);
+}
+
+.mensaje {
+  text-align: center;
+  color: #157347;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* === LISTA DE IMÁGENES (tipo tabla/grid) === */
+.lista-imagenes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.imagen-item {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.imagen-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.imagen-item p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* === BOTONES DE ACCIÓN === */
+.form-acciones {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-accion {
+  background-color: #198754;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-accion:hover {
+  background-color: #146c43;
+  transform: scale(1.05);
+}
+
+/* === FORMULARIO CAMBIO CONTRASEÑA === */
+.cambio-password {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-password {
+  width: 100%;
+  max-width: 300px;
+}
+
+.btn-actualizar {
+  margin-top: 10px;
+}
+
+/* === RESPONSIVO === */
+@media (max-width: 768px) {
+  .form-imagen,
+  .form-cambio-password {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .input-file,
+  .select-tipo,
+  .input-password,
+  .btn-subir,
+  .btn-actualizar {
+    flex: 1 1 100%;
+  }
+  
+  .lista-imagenes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .lista-imagenes {
+    grid-template-columns: 1fr;
+  }
+}
